@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-CameraMonitoring.Worker-c8b51c44-416a-42ba-85a8-8b52bcc358b6</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CameraMonitoring.Application\CameraMonitoring.Application.csproj" />
+    <ProjectReference Include="..\CameraMonitoring.Infrastructure\CameraMonitoring.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

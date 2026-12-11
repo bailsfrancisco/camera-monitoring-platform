@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CameraMonitoring.Api/CameraMonitoring.Api.csproj" />
+    <Project Path="src/CameraMonitoring.Application/CameraMonitoring.Application.csproj" />
+    <Project Path="src/CameraMonitoring.Domain/CameraMonitoring.Domain.csproj" />
+    <Project Path="src/CameraMonitoring.Infrastructure/CameraMonitoring.Infrastructure.csproj" />
+    <Project Path="src/CameraMonitoring.Simulator/CameraMonitoring.Simulator.csproj" />
+    <Project Path="src/CameraMonitoring.Worker/CameraMonitoring.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CameraMonitoring.IntegrationTests/CameraMonitoring.IntegrationTests.csproj" />
+    <Project Path="tests/CameraMonitoring.UnitTests/CameraMonitoring.UnitTests.csproj" />
+  </Folder>
+</Solution>
